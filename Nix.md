@@ -27,9 +27,3 @@ https://cache.nixos.org is where the caching is stored.
 
 
 
-
-
-
-# Nix expressions
-
-
