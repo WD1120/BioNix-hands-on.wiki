@@ -24,6 +24,8 @@ It is Linux and uses the same set of software that are available on Linux.
 https://cache.nixos.org is where the caching is stored. 
 
 
-
+# BioNix 
+Similar to NixOS, sits on top of Nixpkgs and uses the software provided by Nixpkgs to run bioinformatics workflow. 
+It is written in Nix, but not part of Nix. 
 
 
