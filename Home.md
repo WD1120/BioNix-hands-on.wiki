@@ -14,7 +14,7 @@ Otherwise, here are some key introductory documents to explore:
     - Resources
 - **[Virus BreakEnd Project](https://github.com/WEHI-ResearchComputing/BioNix-GettingStarted/wiki/4.-Virus-BreakEnd-Project:-Overview)**: Overview
     - Overview of the Virus BreakEnd project
-    - **[Kraken2](https://github.com/WEHI-ResearchComputing/BioNix-GettingStarted/wiki/4.1-Kraken2)**
+    - **[Kraken2](https://github.com/WEHI-ResearchComputing/BioNix-GettingStarted/wiki/5.1-Kraken2)**
         - Details on Kraken2 within the Virus BreakEnd project
     - **[Migrating Kraken2 from Bash to Nix](https://github.com/WEHI-ResearchComputing/BioNix-GettingStarted/wiki/5.-Migrating-Kraken2-from-Bash-to-Nix)**
 - **[FAQ](https://github.com/WEHI-ResearchComputing/BioNix-GettingStarted/wiki/FAQ)**: Frequently Asked Questions about BioNix
