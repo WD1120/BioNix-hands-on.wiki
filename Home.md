@@ -1,7 +1,7 @@
 Welcome to the BioNix-GettingStarted wiki! Navigate to the following links depending on what you're looking for:
 
 ### WEHI INTERNS BEGIN HERE:
-- **[Welcome Introduction]**: A welcome to the BioNix project from a former student, giving a broad overview of the project ahead.
+- **Welcome Introduction**: A welcome to the BioNix project from a former student, giving a broad overview of the project ahead.
 - **[Onboarding Checklist](https://github.com/WEHI-ResearchComputing/BioNix-GettingStarted/wiki/3.-Onboarding-checklist-for-WEHI-Interns)**: A list of recommended readings and tasks to go through to start off with BioNix
     - Guidelines and steps for onboarding WEHI interns to BioNix
 <br />
